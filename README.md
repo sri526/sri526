@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi 👋 I'm Swarna Sri
 
-<!--
-**sri526/sri526** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Data Science Student
 
-Here are some ideas to get you started:
+Building intelligent systems with **Machine Learning**, **Generative AI**, and **Agentic AI**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 AI & Data Science Student
+- 🤖 Passionate about Artificial Intelligence and Machine Learning
+- 🚀 Currently building real-world AI applications
+- 📚 Continuously learning and improving through hands-on projects
+- 🎯 Goal: Become an AI Engineer
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+- Python
+- Java
+- SQL
+
+**AI & Data Science**
+- Machine Learning
+- Generative AI
+- Agentic AI
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 🌱 Currently Learning
+
+- Large Language Models (LLMs)
+- LangChain
+- LangGraph
+- Retrieval-Augmented Generation (RAG)
+- Multi-Agent AI Systems
+- Model Context Protocol (MCP)
+
+---
+
+## 🚀 Current Projects
+
+- AI Resume Analyzer
+- PlacementGPT
+- Agentic AI Projects
+- Python Problem Solving
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: *(Add your LinkedIn profile URL here)*
+- Email: gr6swarnasri@gmail.com
+
+---
+
+> *"Building today, learning every day, and creating intelligent solutions for tomorrow."*
