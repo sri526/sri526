@@ -57,7 +57,7 @@ Building intelligent systems with **Machine Learning**, **Generative AI**, and *
 
 ## 📫 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/swarna-sri-a186a42b5
+- LinkedIn: https://www.linkedin.com/in/swarnasrirm
 - Email: gr6swarnasri@gmail.com
 
 ---
